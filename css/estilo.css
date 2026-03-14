@@ -1,0 +1,90 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#e5e5e5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.contenedor{
+width:900px;
+}
+
+.productos{
+display:flex;
+gap:40px;
+justify-content:center;
+}
+
+.tarjeta{
+background:white;
+width:250px;
+border-radius:6px;
+overflow:hidden;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.imagen{
+background:#f3f3f3;
+padding:40px;
+}
+
+.imagen img{
+width:120px;
+}
+
+.info{
+padding:20px;
+}
+
+.info h2{
+font-size:14px;
+letter-spacing:2px;
+margin-bottom:10px;
+}
+
+.info p{
+font-size:12px;
+color:#777;
+margin-bottom:10px;
+}
+
+.precio{
+display:block;
+font-size:20px;
+margin-bottom:10px;
+}
+
+.estrellas{
+color:orange;
+font-size:14px;
+}
+
+footer .btn{
+width:100%;
+padding:15px;
+border:none;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+.verde footer .btn{
+background:#1abc9c;
+}
+
+.rojo footer .btn{
+background:#ff4d4d;
+}
+
+.amarillo footer .btn{
+background:#f5b041;
+}
